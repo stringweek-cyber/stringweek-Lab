@@ -1,0 +1,5 @@
+{
+  "name": "과학실험 시약 관리 챗봇",
+  "description": "시약 이름을 입력하면 Gemini API를 통해 해당 시약의 보관법, 폐수 처리 방법, 유해성 정보를 제공하는 챗봇 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
